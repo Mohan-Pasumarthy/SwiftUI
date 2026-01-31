@@ -22,9 +22,12 @@ class MySwapTests: XCTestCase {
     }
     
     func test_swap_two_integers() {
+        //Action
         var val1 = 10
         var val2 = 20
         vm.swapTwoValues(val1: &val1, val2: &val2)
+        
+        //Assert
         XCTAssertEqual(val1, 20, "val1 should be 20")
         XCTAssertEqual(val2, 10, "val2 should be 10")
     }
